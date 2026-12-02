@@ -1,19 +1,19 @@
 {
-  "currentDate": "2026-12-01",
+  "currentDate": "2026-12-02",
   "tasks": [
     {
       "id": "d_0",
       "title": "лайтовые занятия на тренажере(30 минут)",
       "durationMinutes": 30,
       "category": "Ежедневно",
-      "completed": false
+      "completed": true
     },
     {
       "id": "d_1",
       "title": "легкая растяжка(15 минут)",
       "durationMinutes": 15,
       "category": "Ежедневно",
-      "completed": false
+      "completed": true
     },
     {
       "id": "d_2",
@@ -41,14 +41,14 @@
       "title": "упражнения на кор(15 минут)",
       "durationMinutes": 15,
       "category": "Ежедневно",
-      "completed": false
+      "completed": true
     },
     {
       "id": "d_6",
       "title": "вязать(15 минут)",
       "durationMinutes": 15,
       "category": "Ежедневно",
-      "completed": false
+      "completed": true
     },
     {
       "id": "d_7",
@@ -65,27 +65,178 @@
       "completed": false
     },
     {
-      "id": "o_2",
-      "title": "английский язык(1,5 часа)",
+      "id": "o_0",
+      "title": "Танцы с тренером(1,5 часа)",
       "durationMinutes": 90,
       "category": "Другое",
       "completed": false
     },
     {
-      "id": "o_4",
-      "title": "готовка базовая(2 часа)",
-      "durationMinutes": 120,
+      "id": "o_6",
+      "title": "чтение(1 час)",
+      "durationMinutes": 60,
       "category": "Другое",
       "completed": false
     },
     {
-      "id": "o_8",
-      "title": "запускаьть робота мыть полы",
+      "id": "o_9",
+      "title": "вытирать пыль",
       "durationMinutes": 15,
       "category": "Другое",
       "completed": false
     }
   ],
   "activeTimer": null,
-  "history": []
+  "history": [
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 30
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "Танцы с тренером(1,5 часа)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "чтение(1 час)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "вытирать пыль",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "Танцы с тренером(1,5 часа)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "вытирать пыль",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "чтение(1 час)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "чтение(1 час)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "Танцы с тренером(1,5 часа)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "вытирать пыль",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 30
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "лайтовые занятия на тренажере(30 минут)",
+      "minutes": 30
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "легкая растяжка(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "упражнения на кор(15 минут)",
+      "minutes": 15
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfWeek": "ср",
+      "title": "вязать(15 минут)",
+      "minutes": 15
+    }
+  ]
 }

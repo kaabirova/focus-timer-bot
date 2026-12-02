@@ -1,0 +1,11 @@
+services:
+  focus-timer-bot:
+    build: .
+    container_name: focus-timer-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - STATE_FILE_PATH=/app/data/state.json
+    volumes:
+      - ./data:/app/data
